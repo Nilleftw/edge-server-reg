@@ -1,0 +1,42 @@
+Windows Registry Editor Version 5.00
+
+; ====================================================
+; USER-ONLY EDGE POLICIES (HKCU)
+; ====================================================
+
+[HKEY_CURRENT_USER\SOFTWARE\Policies\Microsoft\Edge]
+
+; Disable first-run experience
+"HideFirstRunExperience"=dword:00000001
+
+; Disable automatic import, default browser nags, recommendations
+"AutoImportAtFirstRun"=dword:00000000
+"ShowRecommendationsEnabled"=dword:00000000
+"DefaultBrowserSettingsCampaignEnabled"=dword:00000000
+
+; Disable MSN news feed (blank new tab)
+"NewTabPageSetFeedType"=dword:00000000
+"NewTabPageLocation"="about:blank"
+
+; Disable shopping, rewards, sidebar, etc.
+"EdgeShoppingAssistantEnabled"=dword:00000000
+"ShowMicrosoftRewards"=dword:00000000
+"HubsSidebarEnabled"=dword:00000000
+"StandaloneHubsSidebarEnabled"=dword:00000000
+
+; Disable sync and implicit sign-in
+"SyncDisabled"=dword:00000001
+"ImplicitSignInEnabled"=dword:00000000
+
+; Disable Bing “Trending Searches”
+; Confirmed via AddressBarTrendingSuggestEnabled policy
+"AddressBarTrendingSuggestEnabled"=dword:00000000
+
+
+; ====================================================
+; USER-ONLY WINDOWS DARK MODE (HKCU)
+; ====================================================
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize]
+"AppsUseLightTheme"=dword:00000000
+"SystemUsesLightTheme"=dword:00000000
